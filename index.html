@@ -651,6 +651,35 @@ function getReply(msg) {
     if (msg.includes("css")) return "CSS styles your website 🎨";
     if (msg.includes("js")) return "JavaScript adds interactivity ⚡";
     if (msg.includes("hello")) return "Hey 👋 how can I help?";
+    if(msg.includes("how are you")) return "I'm just a bot, but I'm doing great! 😊";
+    if(msg.includes("who are you")) return "I'm TechEdify's AI assistant, here to help you learn!"; 
+    if(msg.includes("help")) return "Sure! Ask me anything about HTML, CSS or JS.";
+    if(msg.includes("thank")) return "You're welcome! Happy coding! 🚀";
+    if(msg.includes("bye")) return "Goodbye! Keep learning and have a great day! 👋";
+    if (msg.includes("course")) return "Check out our courses on HTML, CSS and JavaScript! 📚";
+    if (msg.includes("blog")) return "Visit our blog for the latest articles and tutorials! 📝";
+    if (msg.includes("contact")) return "You can contact us at contact@techedify.com";
+    if (msg.includes("about")) return "TechEdify is your gateway to quality education in web development! 🌐";
+    if (msg.includes("signup") || msg.includes("register")) return "Join us today and start your learning journey! 🚀";
+    if (msg.includes("price") || msg.includes("cost")) return "Our courses are affordable and packed with value! Check our pricing page for details.";
+    if (msg.includes("support")) return "Our support team is here to help you 24/7! Contact us anytime.";
+    if (msg.includes("feedback")) return "We'd love to hear your feedback! Please share your thoughts with us.";
+    if (msg.includes(" Structure & Tags")) return "HTML uses tags like <div>, <p>, <a> to structure content.";
+    if (msg.includes("hyperlink")) return "You can create a hyperlink in HTML using the <a> tag with the href attribute.";
+    if (msg.includes("image")) return "You can insert an image in HTML using the <img> tag with the src attribute.";
+    if (msg.includes("form")) return "You can create a form in HTML using the <form> tag.";
+    if (msg.includes("class selector")) return "You can apply a class selector in CSS by using a period (.) followed by the class name.";
+    if (msg.includes("ID selector")) return "You can select an element by its ID in CSS by using a hash (#) followed by the ID name.";
+    if (msg.includes("padding")) return "You can add space inside an element’s border using the padding property in CSS.";
+    if (msg.includes("margin")) return "You can add space outside an element’s border using the margin property in CSS.";
+    if (msg.includes("event listener")) return "An event listener in JavaScript is a function that waits for a specific event to occur, such as a click or keypress.";
+    if (msg.includes("DOM manipulation?")) return "DOM manipulation refers to the process of changing the structure, content, or style of HTML elements using JavaScript.";
+    if (msg.includes("callback function?")) return "A callback function is a function that is passed as an argument to another function and is executed after the outer function completes.";
+    if (msg.includes(" HTTP requests?")) return "Axios is a popular JavaScript library for making HTTP requests.";
+    if (msg.includes("AI bots?")) return "JSON (JavaScript Object Notation) is a lightweight data interchange format that is easy for humans to read and write and easy for machines to parse and generate. It is commonly used in AI bots for transmitting data between the client and server.";
+    if (msg.includes("AI responses")) return "You can display AI responses on a webpage by updating the content of a specific HTML element using JavaScript.";
+    if (msg.includes("API request?")) return "Headers in an API request provide additional information about the request, such as authentication tokens, content type, and other metadata.";
+    if (msg.includes("modular")) return "Modular JavaScript is a design pattern that involves breaking down large codebases into smaller, manageable modules. This promotes code reusability and maintainability.               ";
     
     return "Try asking about HTML, CSS or JS 😎";
 }
